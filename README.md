@@ -1,16 +1,21 @@
-## Hi there 👋
+¡Hola! 👋 Bienvenid@ a mi espacio en GitHub
 
-<!--
-**jreynoso2701/jreynoso2701** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sobre mí 🧑💻
+Me llamo Juan Rafael Reyoso y soy un entusiasta de la tecnología y el desarrollo de software desde Zapopan Jalisco MX. 
+Aquí comparto proyectos libres, portafolio y algunos propios para mostrar lo que he aprendido y creado.
 
-Here are some ideas to get you started:
+🌱 Actualmente aprendiendo y mejorando en cada día.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 Trabajo en proyectos que van desde ERP, CRM, APPs Personalizadas y hasta Proyectos con Automatización e IA.
+
+📫 ¿Quieres contactarme? Escríbeme a: juan@constelacion-r.com
+
+Categorías:
+📂 Proyectos libres	Código abierto para que todos usen.
+🎨 Proyectos de portafolio	Muestras de mi trabajo profesional - Portafolio.
+🛠️ Proyectos propios	Ideas y creaciones personales.
+
+¡Gracias por visitar! 🙌
+Espero que encuentres algo útil o interesante. 
+
+No dudes en abrir un issue o hacer un fork si te gustaría contribuir. ¡Feliz código! 💻✨
